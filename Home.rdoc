@@ -1,0 +1,20 @@
+Welcome to the gsimplecal wiki!
+
+== Installation
+
+```Bash
+    # Chose one of two options: to clone the repository
+    git clone git://github.com/dmedvinsky/gsimplecal.git
+    cd gsimplecal
+    # to download the tarball ([[list of downloads|http://github.com/dmedvinsky/gsimplecal/downloads]])
+    wget http://github.com/dmedvinsky/gsimplecal/tarball/$tagname
+    tar zxvf *gsimplecal*.tar.gz
+    cd *gsimplecal*
+    # Build the program
+    ./autogen.sh
+    ./configure
+    make
+    # Install it
+    sudo make install
+    ````
+
