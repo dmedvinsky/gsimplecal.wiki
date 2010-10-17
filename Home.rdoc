@@ -26,20 +26,20 @@ You will need autogen, autoconf, automake, g++, gtk2, gtk2-dev in order to build
 
 // TODO
 
-See the ``man gsimplecal`` for configuration details.
+See the +man gsimplecal+ for configuration details.
 
 == Useful tips
 
-As of version 0.6 gsimplecal now can handle two command line arguments: ``next_month`` and ``prev_month``. When you run gsimplecal first time it ignores those arguments, but when you run it again while calendar is shown, it makes the running instance switch the months, forwards and backwards accordingly.
+As of version 0.6 gsimplecal now can handle two command line arguments: +next_month+ and +prev_month+. When you run gsimplecal first time it ignores those arguments, but when you run it again while calendar is shown, it makes the running instance switch the months, forwards and backwards accordingly.
 
 So here is now you can use this feature, for example with openbox and tint2:
 
-In ``~/.config/tint2/tint2rc``:
+In +~/.config/tint2/tint2rc+:
 
     clock_lclick_command = gsimplecal prev_month
     clock_rclick_command = gsimplecal next_month
 
-In ``~/.config/openbox/rc.xml``:
+In +~/.config/openbox/rc.xml+:
 
     <applications>
         <!-- ... -->
