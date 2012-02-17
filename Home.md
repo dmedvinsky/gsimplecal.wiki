@@ -8,8 +8,7 @@ There are several maintained packages that I know of:
 
 * [Arch Linux](http://aur.archlinux.org/packages.php?ID=35985)
 * [Debian Linux](http://packages.debian.org/sid/gsimplecal)
-* [Ubuntu Linux](https://code.launchpad.net/~openbox-desktop.team/openbox-desktop.project/gsimplecal)
-    (plus you can use Debian package, I guess)
+* [Ubuntu Linux](http://packages.ubuntu.com/precise/gsimplecal)
 
 
 ### Building manually
