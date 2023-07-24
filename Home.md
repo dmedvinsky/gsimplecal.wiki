@@ -8,7 +8,7 @@ There are several maintained packages that I know of:
 
 * [Arch Linux](http://www.archlinux.org/packages/community/x86_64/gsimplecal/)
 
-        sudo pacman -Sy gsimplecal
+        sudo pacman -S gsimplecal
 
 * [Debian Linux](http://packages.debian.org/wheezy/gsimplecal)
 
