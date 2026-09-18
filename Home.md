@@ -6,15 +6,15 @@ Welcome to the gsimplecal wiki!
 
 There are several maintained packages that I know of:
 
-* [Arch Linux](http://www.archlinux.org/packages/community/x86_64/gsimplecal/)
+* Arch Linux
 
         sudo pacman -S gsimplecal
 
-* [Debian Linux](http://packages.debian.org/wheezy/gsimplecal)
+* Debian Linux
 
         sudo apt-get install gsimplecal
 
-* [Ubuntu Linux](http://packages.ubuntu.com/sausy/gsimplecal)
+* Ubuntu Linux
 
         sudo apt-get install gsimplecal
 
